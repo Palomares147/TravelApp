@@ -6,8 +6,23 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B59F2C202F8863240039AB4F /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1E2F8851CF0039AB4F /* SplashViewController.swift */; };
+		B59F2C212F88632E0039AB4F /* PlacesListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1D2F8851BB0039AB4F /* PlacesListViewController.swift */; };
+		B59F2C222F8863320039AB4F /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1C2F8851AA0039AB4F /* LoginViewController.swift */; };
+		B59F2C232F8863390039AB4F /* Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1A2F88518F0039AB4F /* Validators.swift */; };
+		B59F2C242F8863420039AB4F /* Places.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1B2F88519B0039AB4F /* Places.swift */; };
+		B59F2C252F8863470039AB4F /* PlaceTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59F2C1F2F8851DF0039AB4F /* PlaceTableViewCell.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B59F2BFE2F88513D0039AB4F /* TravelApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TravelApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B59F2C1A2F88518F0039AB4F /* Validators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validators.swift; sourceTree = "<group>"; };
+		B59F2C1B2F88519B0039AB4F /* Places.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Places.swift; sourceTree = "<group>"; };
+		B59F2C1C2F8851AA0039AB4F /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		B59F2C1D2F8851BB0039AB4F /* PlacesListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesListViewController.swift; sourceTree = "<group>"; };
+		B59F2C1E2F8851CF0039AB4F /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		B59F2C1F2F8851DF0039AB4F /* PlaceTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceTableViewCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -46,6 +61,10 @@
 			isa = PBXGroup;
 			children = (
 				B59F2C002F88513D0039AB4F /* TravelApp */,
+				B59F2C172F8851690039AB4F /* Views */,
+				B59F2C192F88517C0039AB4F /* ViewControllers */,
+				B59F2C182F8851710039AB4F /* Helpers */,
+				B59F2C162F88515B0039AB4F /* Models */,
 				B59F2BFF2F88513D0039AB4F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +75,40 @@
 				B59F2BFE2F88513D0039AB4F /* TravelApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B59F2C162F88515B0039AB4F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B59F2C1B2F88519B0039AB4F /* Places.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B59F2C172F8851690039AB4F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B59F2C1F2F8851DF0039AB4F /* PlaceTableViewCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B59F2C182F8851710039AB4F /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				B59F2C1A2F88518F0039AB4F /* Validators.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		B59F2C192F88517C0039AB4F /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				B59F2C1E2F8851CF0039AB4F /* SplashViewController.swift */,
+				B59F2C1D2F8851BB0039AB4F /* PlacesListViewController.swift */,
+				B59F2C1C2F8851AA0039AB4F /* LoginViewController.swift */,
+			);
+			path = ViewControllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +185,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B59F2C212F88632E0039AB4F /* PlacesListViewController.swift in Sources */,
+				B59F2C202F8863240039AB4F /* SplashViewController.swift in Sources */,
+				B59F2C232F8863390039AB4F /* Validators.swift in Sources */,
+				B59F2C252F8863470039AB4F /* PlaceTableViewCell.swift in Sources */,
+				B59F2C242F8863420039AB4F /* Places.swift in Sources */,
+				B59F2C222F8863320039AB4F /* LoginViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -149,7 +208,6 @@
 				INFOPLIST_FILE = TravelApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -180,7 +238,6 @@
 				INFOPLIST_FILE = TravelApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
